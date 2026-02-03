@@ -1,0 +1,25 @@
+name: chat_bot_app
+description: A new Flutter project for Dialogflow Chatbot.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dialog_flowtter: ^0.3.3
+  bubble: ^1.2.1
+  intl: ^0.18.1
+  http: ^0.13.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/dialogflow_auth.json
